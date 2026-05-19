@@ -1,0 +1,909 @@
+Archive member included to satisfy reference by file (symbol)
+
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(addsf3.o)
+                              build/tmp/sp.o (__subsf3)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(addsf3x.o)
+                              E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(addsf3.o) (__addsf3x)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(cmpsf2.o)
+                              build/tmp/sp.o (__ltsf2)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(cos.o)
+                              build/tmp/sp.o (cosf)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(divsf3.o)
+                              build/tmp/sp.o (__divsf3)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(divsf3x.o)
+                              E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(divsf3.o) (__divsf3x)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fixunssfsi.o)
+                              build/tmp/sp.o (__fixunssfsi)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(floatsisf.o)
+                              build/tmp/sp.o (__floatunsisf)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(floor.o)
+                              build/tmp/sp.o (floorf)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_cmp.o)
+                              E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(cmpsf2.o) (__fp_cmp)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_inf.o)
+                              E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(addsf3x.o) (__fp_inf)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_mintl.o)
+                              E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(floor.o) (__fp_mintl)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_mpack.o)
+                              E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(floor.o) (__fp_mpack)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_nan.o)
+                              E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(addsf3x.o) (__fp_nan)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_pscA.o)
+                              E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(addsf3x.o) (__fp_pscA)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_pscB.o)
+                              E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(addsf3x.o) (__fp_pscB)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_rempio2.o)
+                              E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(cos.o) (__fp_rempio2)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_round.o)
+                              E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(addsf3.o) (__fp_round)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_sinus.o)
+                              E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(cos.o) (__fp_sinus)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_split3.o)
+                              E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(addsf3x.o) (__fp_split3)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_trunc.o)
+                              E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(floor.o) (__fp_trunc)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_zero.o)
+                              E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(addsf3x.o) (__fp_zero)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(log.o)
+                              build/tmp/sp.o (logf)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(lround.o)
+                              build/tmp/sp.o (lroundf)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(mulsf3.o)
+                              build/tmp/sp.o (__mulsf3)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(mulsf3x.o)
+                              E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(log.o) (__mulsf3x)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(sin.o)
+                              build/tmp/sp.o (sinf)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_powser.o)
+                              E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(log.o) (__fp_powser)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_powsodd.o)
+                              E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_sinus.o) (__fp_powsodd)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_umulhisi3.o)
+                              build/tmp/sp.o (__umulhisi3)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_mulsi3.o)
+                              build/tmp/sp.o (__mulsi3)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_udivmodsi4.o)
+                              build/tmp/sp.o (__udivmodsi4)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_exit.o)
+                              C:/Program Files/Microchip/MPLABX/v6.30/packs/Microchip/ATmega_DFP/3.5.296/gcc/dev/atmega32a/avr5/crtatmega32a.o (exit)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_tablejump2.o)
+                              build/tmp/sp.o (__tablejump2__)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_copy_data.o)
+                              build/tmp/sp.o (__do_copy_data)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_clear_bss.o)
+                              build/tmp/sp.o (__do_clear_bss)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_muluhisi3.o)
+                              E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_mulsi3.o) (__muluhisi3)
+E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libc.a(memcpy.o)
+                              build/tmp/sp.o (memcpy)
+
+Discarded input sections
+
+ .data          0x00000000        0x0 C:/Program Files/Microchip/MPLABX/v6.30/packs/Microchip/ATmega_DFP/3.5.296/gcc/dev/atmega32a/avr5/crtatmega32a.o
+ .bss           0x00000000        0x0 C:/Program Files/Microchip/MPLABX/v6.30/packs/Microchip/ATmega_DFP/3.5.296/gcc/dev/atmega32a/avr5/crtatmega32a.o
+ .text          0x00000000        0x0 build/tmp/sp.o
+ .data          0x00000000        0x0 build/tmp/sp.o
+ .bss           0x00000000        0x0 build/tmp/sp.o
+ .text          0x00000000        0x0 build/tmp/lcd.o
+ .data          0x00000000        0x0 build/tmp/lcd.o
+ .bss           0x00000000        0x0 build/tmp/lcd.o
+ .text.lcd_create_char
+                0x00000000       0x2e build/tmp/lcd.o
+ .text.LCD_Read_Char
+                0x00000000       0x40 build/tmp/lcd.o
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(addsf3.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(addsf3.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(addsf3.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(addsf3x.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(addsf3x.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(addsf3x.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(cmpsf2.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(cmpsf2.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(cmpsf2.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(cos.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(cos.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(cos.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(divsf3.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(divsf3.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(divsf3.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(divsf3x.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(divsf3x.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(divsf3x.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fixunssfsi.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fixunssfsi.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fixunssfsi.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(floatsisf.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(floatsisf.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(floatsisf.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(floor.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(floor.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(floor.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_cmp.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_cmp.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_cmp.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_inf.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_inf.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_inf.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_mintl.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_mintl.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_mintl.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_mpack.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_mpack.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_mpack.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_nan.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_nan.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_nan.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_pscA.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_pscA.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_pscA.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_pscB.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_pscB.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_pscB.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_rempio2.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_rempio2.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_rempio2.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_round.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_round.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_round.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_sinus.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_sinus.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_sinus.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_split3.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_split3.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_split3.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_trunc.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_trunc.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_trunc.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_zero.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_zero.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_zero.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(log.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(log.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(log.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(lround.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(lround.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(lround.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(mulsf3.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(mulsf3.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(mulsf3.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(mulsf3x.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(mulsf3x.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(mulsf3x.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(sin.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(sin.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(sin.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_powser.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_powser.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_powser.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_powsodd.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_powsodd.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_powsodd.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_umulhisi3.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_umulhisi3.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_umulhisi3.o)
+ .text.libgcc.div
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_umulhisi3.o)
+ .text.libgcc   0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_umulhisi3.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_umulhisi3.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_umulhisi3.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_umulhisi3.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_umulhisi3.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_mulsi3.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_mulsi3.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_mulsi3.o)
+ .text.libgcc.div
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_mulsi3.o)
+ .text.libgcc   0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_mulsi3.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_mulsi3.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_mulsi3.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_mulsi3.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_mulsi3.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_udivmodsi4.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_udivmodsi4.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.mul
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_udivmodsi4.o)
+ .text.libgcc   0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_udivmodsi4.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_exit.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_exit.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.mul
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.div
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc   0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_exit.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_tablejump2.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_tablejump2.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_tablejump2.o)
+ .text.libgcc.mul
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_tablejump2.o)
+ .text.libgcc.div
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_tablejump2.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_tablejump2.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_tablejump2.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_tablejump2.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_tablejump2.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_copy_data.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_copy_data.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.mul
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.div
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc   0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_copy_data.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_clear_bss.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_clear_bss.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc.mul
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc.div
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc   0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_clear_bss.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_muluhisi3.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_muluhisi3.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_muluhisi3.o)
+ .text.libgcc.div
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_muluhisi3.o)
+ .text.libgcc   0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_muluhisi3.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_muluhisi3.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_muluhisi3.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_muluhisi3.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_muluhisi3.o)
+ .text          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libc.a(memcpy.o)
+ .data          0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libc.a(memcpy.o)
+ .bss           0x00000000        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libc.a(memcpy.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+text             0x00000000         0x00008000         xr
+data             0x00800060         0x00000800         rw!x
+eeprom           0x00810000         0x00000400         rw!x
+fuse             0x00820000         0x00000002         rw!x
+lock             0x00830000         0x00000400         rw!x
+signature        0x00840000         0x00000400         rw!x
+user_signatures  0x00850000         0x00000400         rw!x
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD C:/Program Files/Microchip/MPLABX/v6.30/packs/Microchip/ATmega_DFP/3.5.296/gcc/dev/atmega32a/avr5/crtatmega32a.o
+START GROUP
+LOAD build/tmp/sp.o
+LOAD build/tmp/lcd.o
+LOAD E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a
+END GROUP
+START GROUP
+LOAD E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a
+LOAD E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a
+LOAD E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libc.a
+LOAD C:/Program Files/Microchip/MPLABX/v6.30/packs/Microchip/ATmega_DFP/3.5.296/gcc/dev/atmega32a/avr5\libatmega32a.a
+END GROUP
+                [0x00000000]                      __TEXT_REGION_ORIGIN__ = DEFINED (__TEXT_REGION_ORIGIN__)?__TEXT_REGION_ORIGIN__:0x0
+                [0x00008000]                      __TEXT_REGION_LENGTH__ = DEFINED (__TEXT_REGION_LENGTH__)?__TEXT_REGION_LENGTH__:0x20000
+                [0x00800060]                      __DATA_REGION_ORIGIN__ = DEFINED (__DATA_REGION_ORIGIN__)?__DATA_REGION_ORIGIN__:0x800060
+                [0x00000800]                      __DATA_REGION_LENGTH__ = DEFINED (__DATA_REGION_LENGTH__)?__DATA_REGION_LENGTH__:0xffa0
+                [0x00000400]                      __EEPROM_REGION_LENGTH__ = DEFINED (__EEPROM_REGION_LENGTH__)?__EEPROM_REGION_LENGTH__:0x10000
+                [0x00000002]                      __FUSE_REGION_LENGTH__ = DEFINED (__FUSE_REGION_LENGTH__)?__FUSE_REGION_LENGTH__:0x400
+                0x00000400                        __LOCK_REGION_LENGTH__ = DEFINED (__LOCK_REGION_LENGTH__)?__LOCK_REGION_LENGTH__:0x400
+                0x00000400                        __SIGNATURE_REGION_LENGTH__ = DEFINED (__SIGNATURE_REGION_LENGTH__)?__SIGNATURE_REGION_LENGTH__:0x400
+                0x00000400                        __USER_SIGNATURE_REGION_LENGTH__ = DEFINED (__USER_SIGNATURE_REGION_LENGTH__)?__USER_SIGNATURE_REGION_LENGTH__:0x400
+
+.hash
+ *(.hash)
+
+.dynsym
+ *(.dynsym)
+
+.dynstr
+ *(.dynstr)
+
+.gnu.version
+ *(.gnu.version)
+
+.gnu.version_d
+ *(.gnu.version_d)
+
+.gnu.version_r
+ *(.gnu.version_r)
+
+.rel.init
+ *(.rel.init)
+
+.rela.init
+ *(.rela.init)
+
+.rel.text
+ *(.rel.text)
+ *(.rel.text.*)
+ *(.rel.gnu.linkonce.t*)
+
+.rela.text
+ *(.rela.text)
+ *(.rela.text.*)
+ *(.rela.gnu.linkonce.t*)
+
+.rel.fini
+ *(.rel.fini)
+
+.rela.fini
+ *(.rela.fini)
+
+.rel.rodata
+ *(.rel.rodata)
+ *(.rel.rodata.*)
+ *(.rel.gnu.linkonce.r*)
+
+.rela.rodata
+ *(.rela.rodata)
+ *(.rela.rodata.*)
+ *(.rela.gnu.linkonce.r*)
+
+.rel.data
+ *(.rel.data)
+ *(.rel.data.*)
+ *(.rel.gnu.linkonce.d*)
+
+.rela.data
+ *(.rela.data)
+ *(.rela.data.*)
+ *(.rela.gnu.linkonce.d*)
+
+.rel.ctors
+ *(.rel.ctors)
+
+.rela.ctors
+ *(.rela.ctors)
+
+.rel.dtors
+ *(.rel.dtors)
+
+.rela.dtors
+ *(.rela.dtors)
+
+.rel.got
+ *(.rel.got)
+
+.rela.got
+ *(.rela.got)
+
+.rel.bss
+ *(.rel.bss)
+
+.rela.bss
+ *(.rela.bss)
+
+.rel.plt
+ *(.rel.plt)
+
+.rela.plt
+ *(.rela.plt)
+
+.text           0x00000000     0x7996
+ *(.vectors)
+ .vectors       0x00000000       0x54 C:/Program Files/Microchip/MPLABX/v6.30/packs/Microchip/ATmega_DFP/3.5.296/gcc/dev/atmega32a/avr5/crtatmega32a.o
+                0x00000000                __vector_default
+                0x00000000                __vectors
+ *(.vectors)
+ *(.progmem.gcc*)
+                0x00000054                        . = ALIGN (0x2)
+                0x00000054                        __trampolines_start = .
+ *(.trampolines)
+ .trampolines   0x00000054        0x0 linker stubs
+ *(.trampolines*)
+                0x00000054                        __trampolines_end = .
+ *libprintf_flt.a:*(.progmem.data)
+ *libc.a:*(.progmem.data)
+ *(.progmem.*)
+ .progmem.data.g_templates
+                0x00000054     0x3610 build/tmp/sp.o
+ .progmem.data.g_hamming
+                0x00003664      0x200 build/tmp/sp.o
+ .progmem.data.g_mel_w
+                0x00003864     0x1a34 build/tmp/sp.o
+                0x00005298                        . = ALIGN (0x2)
+ *(.lowtext)
+ *(.lowtext*)
+                0x00005298                        __ctors_start = .
+ *(.ctors)
+                0x00005298                        __ctors_end = .
+                0x00005298                        __dtors_start = .
+ *(.dtors)
+                0x00005298                        __dtors_end = .
+ SORT_BY_NAME(*)(.ctors)
+ SORT_BY_NAME(*)(.dtors)
+ *(.init0)
+ .init0         0x00005298        0x0 C:/Program Files/Microchip/MPLABX/v6.30/packs/Microchip/ATmega_DFP/3.5.296/gcc/dev/atmega32a/avr5/crtatmega32a.o
+                0x00005298                __init
+ *(.init0)
+ *(.init1)
+ *(.init1)
+ *(.init2)
+ .init2         0x00005298        0xc C:/Program Files/Microchip/MPLABX/v6.30/packs/Microchip/ATmega_DFP/3.5.296/gcc/dev/atmega32a/avr5/crtatmega32a.o
+ *(.init2)
+ *(.init3)
+ *(.init3)
+ *(.init4)
+ .init4         0x000052a4       0x16 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_copy_data.o)
+                0x000052a4                __do_copy_data
+ .init4         0x000052ba       0x10 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_clear_bss.o)
+                0x000052ba                __do_clear_bss
+ *(.init4)
+ *(.init5)
+ *(.init5)
+ *(.init6)
+ *(.init6)
+ *(.init7)
+ *(.init7)
+ *(.init8)
+ *(.init8)
+ *(.init9)
+ .init9         0x000052ca        0x8 C:/Program Files/Microchip/MPLABX/v6.30/packs/Microchip/ATmega_DFP/3.5.296/gcc/dev/atmega32a/avr5/crtatmega32a.o
+ *(.init9)
+ *(.text)
+ .text          0x000052d2        0x4 C:/Program Files/Microchip/MPLABX/v6.30/packs/Microchip/ATmega_DFP/3.5.296/gcc/dev/atmega32a/avr5/crtatmega32a.o
+                0x000052d2                __vector_1
+                0x000052d2                __vector_12
+                0x000052d2                __bad_interrupt
+                0x000052d2                __vector_6
+                0x000052d2                __vector_3
+                0x000052d2                __vector_11
+                0x000052d2                __vector_13
+                0x000052d2                __vector_17
+                0x000052d2                __vector_19
+                0x000052d2                __vector_5
+                0x000052d2                __vector_4
+                0x000052d2                __vector_9
+                0x000052d2                __vector_2
+                0x000052d2                __vector_15
+                0x000052d2                __vector_8
+                0x000052d2                __vector_14
+                0x000052d2                __vector_10
+                0x000052d2                __vector_16
+                0x000052d2                __vector_18
+                0x000052d2                __vector_20
+                0x000052d6                        . = ALIGN (0x2)
+ *(.text.*)
+ .text.uart_tx_byte
+                0x000052d6        0x8 build/tmp/sp.o
+ .text.uart_puts
+                0x000052de       0x20 build/tmp/sp.o
+ .text.spi_xfer
+                0x000052fe       0x2a build/tmp/sp.o
+ .text.sram_write
+                0x00005328       0x54 build/tmp/sp.o
+ .text.sram_read
+                0x0000537c       0x56 build/tmp/sp.o
+ .text.adc_read_u8
+                0x000053d2        0xa build/tmp/sp.o
+ .text.leds_all_off
+                0x000053dc        0xe build/tmp/sp.o
+ .text.word_str
+                0x000053ea       0x46 build/tmp/sp.o
+ .text.timer1_stop
+                0x00005430        0xa build/tmp/sp.o
+ .text.timer1_start_capture
+                0x0000543a       0x28 build/tmp/sp.o
+ .text.show_home_lcd
+                0x00005462       0x12 build/tmp/sp.o
+ .text.mfcc_one_frame
+                0x00005474      0xdf8 build/tmp/sp.o
+ .text.run_capture_and_recognize
+                0x0000626c      0x9de build/tmp/sp.o
+ .text.__vector_7
+                0x00006c4a       0xbc build/tmp/sp.o
+                0x00006c4a                __vector_7
+ .text.main     0x00006d06      0x2ba build/tmp/sp.o
+                0x00006d06                main
+ .text.LCD_Command
+                0x00006fc0       0x46 build/tmp/lcd.o
+                0x00006fc0                LCD_Command
+ .text.LCD_Char
+                0x00007006       0x46 build/tmp/lcd.o
+                0x00007006                LCD_Char
+ .text.LCD_Init
+                0x0000704c       0x3a build/tmp/lcd.o
+                0x0000704c                LCD_Init
+ .text.LCD_String
+                0x00007086       0x20 build/tmp/lcd.o
+                0x00007086                LCD_String
+ .text.LCD_String_xy
+                0x000070a6       0x46 build/tmp/lcd.o
+                0x000070a6                LCD_String_xy
+ .text.LCD_Clear
+                0x000070ec       0x18 build/tmp/lcd.o
+                0x000070ec                LCD_Clear
+ .text.LCD_Gotoxy
+                0x00007104       0x28 build/tmp/lcd.o
+                0x00007104                LCD_Gotoxy
+ .text.avr-libc.fplib
+                0x0000712c        0xe E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(addsf3.o)
+                0x0000712c                __subsf3
+                0x0000712e                __addsf3
+ .text.avr-libc.fplib
+                0x0000713a       0xcc E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(addsf3x.o)
+                0x0000715c                __addsf3x
+ .text.avr-libc.fplib
+                0x00007206        0xa E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(cmpsf2.o)
+                0x00007206                __nesf2
+                0x00007206                __eqsf2
+                0x00007206                __cmpsf2
+                0x00007206                __ltsf2
+                0x00007206                __lesf2
+ .text.avr-libc.fplib
+                0x00007210        0xa E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(cos.o)
+                0x00007210                cos
+                0x00007210                cosf
+ .text.avr-libc.fplib
+                0x0000721a        0x8 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(divsf3.o)
+                0x0000721a                __divsf3
+ .text.avr-libc.fplib
+                0x00007222       0xdc E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(divsf3x.o)
+                0x00007242                __divsf3x
+                0x00007248                __divsf3_pse
+ .text.avr-libc.fplib
+                0x000072fe       0x5e E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fixunssfsi.o)
+                0x000072fe                __fixunssfsi
+ .text.avr-libc.fplib
+                0x0000735c       0x7a E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(floatsisf.o)
+                0x0000735c                __floatunsisf
+                0x00007360                __floatsisf
+ .text.avr-libc.fplib
+                0x000073d6       0x2e E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(floor.o)
+                0x000073d6                floorf
+                0x000073d6                floor
+ .text.avr-libc.fplib
+                0x00007404       0x48 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_cmp.o)
+                0x00007404                __fp_cmp
+ .text.avr-libc.fplib
+                0x0000744c        0xc E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_inf.o)
+                0x0000744c                __fp_inf
+ .text.avr-libc.fplib
+                0x00007458       0x36 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_mintl.o)
+                0x00007458                __fp_mintl
+ .text.avr-libc.fplib
+                0x0000748e       0x1c E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_mpack.o)
+                0x0000748e                __fp_mpack
+                0x00007492                __fp_mpack_finite
+ .text.avr-libc.fplib
+                0x000074aa        0x6 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_nan.o)
+                0x000074aa                __fp_nan
+ .text.avr-libc.fplib
+                0x000074b0        0xe E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_pscA.o)
+                0x000074b0                __fp_pscA
+ .text.avr-libc.fplib
+                0x000074be        0xe E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_pscB.o)
+                0x000074be                __fp_pscB
+ .text.avr-libc.fplib
+                0x000074cc       0x56 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_rempio2.o)
+                0x000074d0                __fp_rempio2
+ .text.avr-libc.fplib
+                0x00007522       0x22 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_round.o)
+                0x00007522                __fp_round
+ .text.avr-libc.fplib
+                0x00007544       0x28 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_sinus.o)
+                0x00007544                __fp_sinus
+ .text.avr-libc.fplib
+                0x0000756c       0x44 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_split3.o)
+                0x0000756c                __fp_split3
+                0x0000757c                __fp_splitA
+ .text.avr-libc.fplib
+                0x000075b0       0x30 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_trunc.o)
+                0x000075b0                __fp_trunc
+ .text.avr-libc.fplib
+                0x000075e0        0xe E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_zero.o)
+                0x000075e0                __fp_zero
+                0x000075e2                __fp_szero
+ .text.avr-libc.fplib
+                0x000075ee       0xa0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(log.o)
+                0x000075fe                logf
+                0x000075fe                log
+ .text.avr-libc.fplib
+                0x0000768e       0x66 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(lround.o)
+                0x0000768e                lround
+                0x0000768e                lroundf
+ .text.avr-libc.fplib
+                0x000076f4        0x8 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(mulsf3.o)
+                0x000076f4                __mulsf3
+ .text.avr-libc.fplib
+                0x000076fc       0xd2 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(mulsf3x.o)
+                0x0000771a                __mulsf3x
+                0x00007720                __mulsf3_pse
+ .text.avr-libc.fplib
+                0x000077ce       0x10 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(sin.o)
+                0x000077ce                sinf
+                0x000077ce                sin
+ .text.avr-libc.fplib
+                0x000077de       0x4e E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_powser.o)
+                0x000077de                __fp_powser
+ .text.avr-libc.fplib
+                0x0000782c       0x28 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_powsodd.o)
+                0x0000782c                __fp_powsodd
+ .text.libgcc.mul
+                0x00007854       0x1e E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_umulhisi3.o)
+                0x00007854                __umulhisi3
+ .text.libgcc.mul
+                0x00007872       0x20 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_mulsi3.o)
+                0x00007872                __mulsi3
+ .text.libgcc.div
+                0x00007892       0x44 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_udivmodsi4.o)
+                0x00007892                __udivmodsi4
+ .text.libgcc   0x000078d6        0xc E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_tablejump2.o)
+                0x000078d6                __tablejump2__
+ .text.libgcc.mul
+                0x000078e2       0x16 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_muluhisi3.o)
+                0x000078e2                __muluhisi3
+ .text.avr-libc
+                0x000078f8       0x12 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libc.a(memcpy.o)
+                0x000078f8                memcpy
+                0x0000790a                        . = ALIGN (0x2)
+ *(.fini9)
+ .fini9         0x0000790a        0x0 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_exit.o)
+                0x0000790a                _exit
+                0x0000790a                exit
+ *(.fini9)
+ *(.fini8)
+ *(.fini8)
+ *(.fini7)
+ *(.fini7)
+ *(.fini6)
+ *(.fini6)
+ *(.fini5)
+ *(.fini5)
+ *(.fini4)
+ *(.fini4)
+ *(.fini3)
+ *(.fini3)
+ *(.fini2)
+ *(.fini2)
+ *(.fini1)
+ *(.fini1)
+ *(.fini0)
+ .fini0         0x0000790a        0x4 E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/avr5\libgcc.a(_exit.o)
+ *(.fini0)
+ *(.hightext)
+ *(.hightext*)
+ *(.progmemx.*)
+ .progmemx.gcc_fplib.sinus
+                0x0000790e       0x1e E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(fp_sinus.o)
+ .progmemx.gcc_fplib.log
+                0x0000792c       0x5a E:/Faculty of Engineering/8TH Term/Embedded Systems/Labs/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/15.1.0/../../../../avr/lib/avr5\libm.a(log.o)
+                0x00007986                        . = ALIGN (0x2)
+ *(.jumptables)
+ *(.jumptables*)
+ .jumptables.gcc.word_str
+                0x00007986       0x10 build/tmp/sp.o
+                0x00007996                        _etext = .
+
+.data           0x00800060      0x128 load address 0x00007996
+                0x00800060                        PROVIDE (__data_start = .)
+ *(.data)
+ *(.data*)
+ *(.gnu.linkonce.d*)
+ *(.rodata)
+ *(.rodata*)
+ .rodata.word_str.str1.1
+                0x00800060      0x128 build/tmp/sp.o
+                                 0x2e (size before relaxing)
+ .rodata.show_home_lcd.str1.1
+                0x00800188        0xd build/tmp/sp.o
+ .rodata.run_capture_and_recognize.str1.1
+                0x00800188       0x35 build/tmp/sp.o
+ .rodata.main.str1.1
+                0x00800188       0xbd build/tmp/sp.o
+ *(.gnu.linkonce.r*)
+                0x00800246                        . = ALIGN (0x2)
+                0x00800188                        _edata = .
+                0x00800188                        PROVIDE (__data_end = .)
+
+.bss            0x00800188      0x405
+                0x00800188                        PROVIDE (__bss_start = .)
+ *(.bss)
+ *(.bss*)
+ .bss.g_feat_frames
+                0x00800188        0x1 build/tmp/sp.o
+ .bss.g_fft_re  0x00800189      0x400 build/tmp/sp.o
+ .bss.g_abort   0x00800589        0x1 build/tmp/sp.o
+ .bss.g_recording
+                0x0080058a        0x1 build/tmp/sp.o
+ .bss.g_sample_idx
+                0x0080058b        0x2 build/tmp/sp.o
+ *(COMMON)
+                0x0080058d                        PROVIDE (__bss_end = .)
+                0x00007996                        __data_load_start = LOADADDR (.data)
+                0x00007abe                        __data_load_end = (__data_load_start + SIZEOF (.data))
+
+.noinit         0x0080058d        0x0
+                [!provide]                        PROVIDE (__noinit_start = .)
+ *(.noinit .noinit.* .gnu.linkonce.n.*)
+                [!provide]                        PROVIDE (__noinit_end = .)
+                0x0080058d                        _end = .
+                [!provide]                        PROVIDE (__heap_start = .)
+                0x00000000                        __flmap_init_label = DEFINED (__flmap_noinit_start)?__flmap_noinit_start:0x0
+                0x00000000                        __flmap = DEFINED (__flmap)?__flmap:0x0
+
+.eeprom         0x00810000        0x0
+ *(.eeprom*)
+                0x00810000                        __eeprom_end = .
+
+.fuse
+ *(.fuse)
+ *(.lfuse)
+ *(.hfuse)
+ *(.efuse)
+
+.lock
+ *(.lock*)
+
+.signature
+ *(.signature*)
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x00000000       0x2f
+ *(.comment)
+ .comment       0x00000000       0x2f build/tmp/sp.o
+                                 0x30 (size before relaxing)
+ .comment       0x0000002f       0x30 build/tmp/lcd.o
+
+.note.gnu.avr.deviceinfo
+                0x00000000       0x3c
+ .note.gnu.avr.deviceinfo
+                0x00000000       0x3c C:/Program Files/Microchip/MPLABX/v6.30/packs/Microchip/ATmega_DFP/3.5.296/gcc/dev/atmega32a/avr5/crtatmega32a.o
+
+.gnu.build.attributes
+ *(.gnu.build.attributes .gnu.build.attributes.*)
+
+.note.gnu.build-id
+ *(.note.gnu.build-id)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges
+ *(.debug_aranges)
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x00000000      0x4e6
+ *(.debug_info .gnu.linkonce.wi.*)
+ .debug_info    0x00000000      0x4e6 C:/Program Files/Microchip/MPLABX/v6.30/packs/Microchip/ATmega_DFP/3.5.296/gcc/dev/atmega32a/avr5/crtatmega32a.o
+
+.debug_abbrev   0x00000000      0x4a3
+ *(.debug_abbrev)
+ .debug_abbrev  0x00000000      0x4a3 C:/Program Files/Microchip/MPLABX/v6.30/packs/Microchip/ATmega_DFP/3.5.296/gcc/dev/atmega32a/avr5/crtatmega32a.o
+
+.debug_line     0x00000000      0x116
+ *(.debug_line .debug_line.* .debug_line_end)
+ .debug_line    0x00000000      0x116 C:/Program Files/Microchip/MPLABX/v6.30/packs/Microchip/ATmega_DFP/3.5.296/gcc/dev/atmega32a/avr5/crtatmega32a.o
+
+.debug_frame
+ *(.debug_frame)
+
+.debug_str      0x00000000      0x196
+ *(.debug_str)
+ .debug_str     0x00000000      0x196 C:/Program Files/Microchip/MPLABX/v6.30/packs/Microchip/ATmega_DFP/3.5.296/gcc/dev/atmega32a/avr5/crtatmega32a.o
+
+.debug_loc
+ *(.debug_loc)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.debug_ranges
+ *(.debug_ranges)
+
+.debug_addr
+ *(.debug_addr)
+
+.debug_line_str
+ *(.debug_line_str)
+
+.debug_loclists
+ *(.debug_loclists)
+
+.debug_macro
+ *(.debug_macro)
+
+.debug_names
+ *(.debug_names)
+
+.debug_rnglists
+ *(.debug_rnglists)
+
+.debug_str_offsets
+ *(.debug_str_offsets)
+
+.debug_sup
+ *(.debug_sup)
+OUTPUT(build/tmp/out.elf elf32-avr)
+LOAD linker stubs
